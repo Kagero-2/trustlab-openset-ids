@@ -1,0 +1,23 @@
+FIT      :   920,193 baris Benign | hari ['2025-05-24', '2025-05-31', '2025-06-01', '2025-06-28'] | sesi [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+KALIBRASI:   230,049 baris Benign | hari ['2025-06-28'] | sesi [11, 12]
+UJI      :   287,560 baris Benign | hari ['2025-06-28'] | sesi [12]
+
+Baris per kelas per partisi (FIT/KAL/UJI):
+                   FIT     KAL     UJI
+row_0                                 
+API             101488   25372   31715
+Benign          920193  230049  287560
+Bruteforce       58966   14742   18427
+BufferOverflow   37363    9340   11676
+C2Beaconing      51385   12846   16058
+DDoS             78419   19605   24506
+DNS              59192   14798   18497
+DoS              30341    7585    9482
+Evasion           1385     346     433
+Exfiltration     58751   14687   18360
+Exploitation     38750    9688   12109
+MITM              2531     632     791
+PortScan          3841     961    1200
+Slowloris         3065     766     958
+TLSSSL           77449   19362   24203
+WebBased         95525   23881   29852
